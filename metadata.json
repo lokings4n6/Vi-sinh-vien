@@ -1,0 +1,6 @@
+{
+  "name": "Ví Sinh Viên - Chống Viêm Màng Túi",
+  "description": "Ứng dụng quản lý chi tiêu tối giản dành cho sinh viên: theo dõi ngân sách tháng, hạn mức mỗi ngày, cảnh báo viêm màng túi và biểu đồ danh mục.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
